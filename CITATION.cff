@@ -6,6 +6,8 @@ authors:
   - family-names: Qureshi
     given-names: Jamshir
 version: 1.0.1
+doi: 10.5281/zenodo.24770886
+date-released: 2026-12-03
 license: MIT
 repository-code: "https://github.com/Cloudexpert-JQ/hcot-artifact"
 keywords:
