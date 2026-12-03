@@ -1,0 +1,12 @@
+{
+  "title": "HCoT artifact: pre-deployment verification and a tamper-evident decision log",
+  "upload_type": "software",
+  "description": "Reproducible artifact testing nine documented behaviors of hcot-cli 0.2.0: file signing, rejection of tampered, unsigned or wrongly keyed files, and detection of edits, deletions and reordering in a hash-chained decision log. CPU only; about one minute to run. See README for scope and limits.",
+  "creators": [{"name": "Qureshi, Jamshir"}],
+  "license": "MIT",
+  "keywords": ["software supply chain", "code signing", "reproducibility", "artifact evaluation"],
+  "related_identifiers": [
+    {"identifier": "10.51483/IJAIML.5.2.2025.16-22", "relation": "isSupplementTo", "scheme": "doi"},
+    {"identifier": "https://pypi.org/project/hcot-cli/0.2.0/", "relation": "requires", "scheme": "url"}
+  ]
+}

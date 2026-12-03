@@ -1,0 +1,18 @@
+{
+  "hcot_version": "0.2.0",
+  "python": "3.13.18",
+  "platform": "Linux x86_64",
+  "run_utc": "2026-12-03T05:16:10Z",
+  "matched": 9, "total": 9,
+  "experiments": [
+    {"id":"E1","description":"Sign a file with the signer's private key","expected_exit":0,"actual_exit":0,"result":"MATCH"},
+    {"id":"E2","description":"Verify the signed file with the signer's public key","expected_exit":0,"actual_exit":0,"result":"MATCH"},
+    {"id":"E3","description":"Reject the file after one line is appended","expected_exit":1,"actual_exit":1,"result":"MATCH"},
+    {"id":"E4","description":"Reject a valid signature checked with the wrong key","expected_exit":1,"actual_exit":1,"result":"MATCH"},
+    {"id":"E5","description":"Reject a file that has no signature","expected_exit":1,"actual_exit":1,"result":"MATCH"},
+    {"id":"E6","description":"Log of the decisions above verifies as intact","expected_exit":0,"actual_exit":0,"result":"MATCH"},
+    {"id":"E7","description":"Detect a decision rewritten from FAIL to PASS","expected_exit":1,"actual_exit":1,"result":"MATCH"},
+    {"id":"E8","description":"Detect a deleted log entry","expected_exit":1,"actual_exit":1,"result":"MATCH"},
+    {"id":"E9","description":"Detect two log entries swapped","expected_exit":1,"actual_exit":1,"result":"MATCH"}
+  ]
+}

@@ -1,0 +1,4 @@
+work/
+results/summary.json
+__pycache__/
+.ipynb_checkpoints/

@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this artifact, please cite it as below."
+title: "HCoT artifact: pre-deployment verification and a tamper-evident decision log"
+type: software
+authors:
+  - family-names: Qureshi
+    given-names: Jamshir
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/Cloudexpert-JQ/hcot-artifact"
+keywords:
+  - software supply chain
+  - code signing
+  - reproducibility
+  - artifact evaluation
+references:
+  - type: software
+    title: hcot-cli
+    version: 0.2.0
+    url: "https://pypi.org/project/hcot-cli/0.2.0/"
+    authors:
+      - family-names: Qureshi
+        given-names: Jamshir
+  - type: article
+    title: "A Secure and Integrated Approach to Software Code and Docker Image Signing: Introducing the Hybrid Chain of Trust (HCoT) Algorithm"
+    authors:
+      - family-names: Qureshi
+        given-names: Jamshir
+    journal: "International Journal of Artificial Intelligence and Machine Learning"
+    volume: 5
+    issue: 2
+    start: 16
+    end: 22
+    year: 2025
+    doi: "10.51483/IJAIML.5.2.2025.16-22"
