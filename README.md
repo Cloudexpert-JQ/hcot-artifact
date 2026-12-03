@@ -78,11 +78,6 @@ International Journal of Artificial Intelligence and Machine Learning 5(2),
 See `CITATION.cff` (GitHub shows a "Cite this repository" button). A Zenodo
 DOI will be added with the first release.
 
-## AI assistance
-
-Parts of the scripts, notebook and documentation were drafted with help from
-AI assistants and were reviewed, run and checked by the author.
-[Name the tools used.]
 
 ## License
 
