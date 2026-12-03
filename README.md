@@ -1,10 +1,14 @@
 # HCoT artifact: pre-deployment verification and a tamper-evident decision log
+<img width="916" height="274" alt="image" src="https://github.com/user-attachments/assets/5264cb27-9605-49d4-b9f8-67d5c2f711c7" />
+
 
 A small, reproducible artifact that tests nine documented behaviors of
 [hcot-cli 0.2.0](https://pypi.org/project/hcot-cli/0.2.0/)
 ([source](https://github.com/Cloudexpert-JQ/hcot)): signing a file, rejecting
 tampered, unsigned or wrongly keyed files before "deployment", and detecting
 edits to the log that records every decision.
+![Uploading image.png…]()
+
 
 - **Runs on:** any Linux or macOS machine or Jupyter environment with Python 3.10+.
 - **Hardware:** CPU only. No GPU, no Docker, no special network.
@@ -75,8 +79,9 @@ International Journal of Artificial Intelligence and Machine Learning 5(2),
 
 ## How to cite
 
-See `CITATION.cff` (GitHub shows a "Cite this repository" button). A Zenodo
-DOI will be added with the first release.
+See `CITATION.cff` (GitHub shows a "Cite this repository" button). Archived on
+Zenodo: Qureshi, J. (2026). *HCoT artifact: pre-deployment verification and a
+tamper-evident decision log* (v1.0.1). doi:10.5281/zenodo.24770886
 
 
 ## License
