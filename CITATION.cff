@@ -5,7 +5,7 @@ type: software
 authors:
   - family-names: Qureshi
     given-names: Jamshir
-version: 1.0.0
+version: 1.0.1
 license: MIT
 repository-code: "https://github.com/Cloudexpert-JQ/hcot-artifact"
 keywords:
